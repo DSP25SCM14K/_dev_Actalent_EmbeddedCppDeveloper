@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio for embedded C++, embedded Linux, CAN/J1939, diagnostics, HIL/SIL validation, and real-time systems."
+    />
+    <title>Dev Kumar | Embedded C++ Developer Portfolio</title>
+    <link rel="preload" href="assets/embedded-control-architecture.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="telemetry-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Dev Kumar home">
+        <span class="brand-mark">DK</span>
+        <span class="brand-copy">
+          <strong>Dev Kumar</strong>
+          <small>Embedded C++ / Linux</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#systems">Systems</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Embedded C++ | Linux | CAN/J1939 | HIL/SIL</p>
+          <h1>Real-time embedded software with the debugger close at hand.</h1>
+          <p class="hero-lede">
+            I build production-grade embedded C++ systems across Linux targets, POSIX threads,
+            lock-free concurrency, device drivers, CAN/SAE J1939, test plans, and release
+            validation. The through-line is simple: make timing, hardware behavior, and software
+            evidence agree before anything ships.
+          </p>
+
+          <div class="rotator" aria-live="polite">
+            <span>Currently refining</span>
+            <strong id="rotating-text">control loops that respond inside the timing budget</strong>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#systems">
+              <span class="button-icon" aria-hidden="true">[+]</span>
+              View System Map
+            </a>
+            <a class="button secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">
+              <span class="button-icon" aria-hidden="true">{ }</span>
+              GitHub
+            </a>
+            <a class="button secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">
+              <span class="button-icon" aria-hidden="true">01</span>
+              LeetCode
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-tilt>
+          <img
+            src="assets/embedded-control-architecture.png"
+            alt="Embedded control bench with controller hardware, circuit board, oscilloscope traces, CAN network visuals, and validation diagrams"
+          />
+          <div class="image-scan" aria-hidden="true"></div>
+          <div class="hero-signal">
+            <span>bench rhythm</span>
+            <strong>trace -> isolate -> patch -> validate -> release</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics-band" aria-label="Impact highlights">
+        <article class="metric reveal">
+          <span data-count="8">8</span><small>+ yrs</small>
+          <p>building embedded, Linux, industrial, and production software systems</p>
+        </article>
+        <article class="metric reveal">
+          <span data-count="35">35</span><small>%</small>
+          <p>control latency reduction through optimized scheduling and lock-free design</p>
+        </article>
+        <article class="metric reveal">
+          <span data-count="40">40</span><small>%</small>
+          <p>critical defect reduction through root cause analysis and issue triage</p>
+        </article>
+        <article class="metric reveal">
+          <span data-count="99">99</span><small>.99%</small>
+          <p>uptime sustained across industrial machine software and telemetry systems</p>
+        </article>
+      </section>
+
+      <section id="systems" class="section systems-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Systems Map</p>
+          <h2>Software that proves itself on the bench.</h2>
+          <p>
+            The work I enjoy most lives between a compiler, a bus trace, and a hardware target.
+            I design around deterministic execution, instrument the edges, and keep validation
+            close enough that a field issue can be explained from evidence instead of guesses.
+          </p>
+        </div>
+
+        <div class="diagram-panel reveal">
+          <svg class="system-diagram" viewBox="0 0 1120 650" role="img" aria-labelledby="diagram-title diagram-desc">
+            <title id="diagram-title">Embedded C++ delivery architecture</title>
+            <desc id="diagram-desc">
+              Requirements and timing budgets flow into embedded C++ modules, Linux threads,
+              bus interfaces, diagnostics, HIL/SIL validation, and CI release evidence.
+            </desc>
+            <defs>
+              <linearGradient id="flow-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#44d7c7" />
+                <stop offset="50%" stop-color="#f7b84b" />
+                <stop offset="100%" stop-color="#91f783" />
+              </linearGradient>
+              <filter id="glow">
+                <feGaussianBlur stdDeviation="4" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <rect class="diagram-bg" x="20" y="20" width="1080" height="610" rx="24" />
+
+            <g class="diagram-node node-one">
+              <rect x="66" y="102" width="215" height="96" rx="14" />
+              <text x="92" y="140">Requirements</text>
+              <text x="92" y="168">Timing budget</text>
+              <text x="92" y="188">Safety constraints</text>
+            </g>
+
+            <g class="diagram-node node-two">
+              <rect x="338" y="102" width="215" height="96" rx="14" />
+              <text x="364" y="140">Embedded C++</text>
+              <text x="364" y="168">C++17/20 modules</text>
+              <text x="364" y="188">MISRA-aware code</text>
+            </g>
+
+            <g class="diagram-node node-three">
+              <rect x="610" y="102" width="215" height="96" rx="14" />
+              <text x="636" y="140">Linux runtime</text>
+              <text x="636" y="168">POSIX threads</text>
+              <text x="636" y="188">IPC + scheduling</text>
+            </g>
+
+            <g class="diagram-node node-four">
+              <rect x="882" y="102" width="170" height="96" rx="14" />
+              <text x="906" y="140">Interfaces</text>
+              <text x="906" y="168">CAN/J1939</text>
+              <text x="906" y="188">Ethernet, SPI/I2C</text>
+            </g>
+
+            <g class="diagram-node node-five">
+              <rect x="198" y="318" width="220" height="96" rx="14" />
+              <text x="224" y="356">Diagnostics</text>
+              <text x="224" y="384">GDB, Valgrind</text>
+              <text x="224" y="404">Wireshark, CANape</text>
+            </g>
+
+            <g class="diagram-node node-six">
+              <rect x="478" y="318" width="220" height="96" rx="14" />
+              <text x="504" y="356">Validation</text>
+              <text x="504" y="384">Unit + integration</text>
+              <text x="504" y="404">HIL/SIL regression</text>
+            </g>
+
+            <g class="diagram-node node-seven">
+              <rect x="758" y="318" width="220" height="96" rx="14" />
+              <text x="784" y="356">Release evidence</text>
+              <text x="784" y="384">Root cause notes</text>
+              <text x="784" y="404">Test plans + CI</text>
+            </g>
+
+            <path class="flow-line" d="M281 150 C304 150 314 150 338 150" />
+            <path class="flow-line" d="M553 150 C578 150 588 150 610 150" />
+            <path class="flow-line" d="M825 150 C850 150 858 150 882 150" />
+            <path class="flow-line" d="M966 198 C958 254 395 244 308 318" />
+            <path class="flow-line" d="M418 366 C442 366 454 366 478 366" />
+            <path class="flow-line" d="M698 366 C724 366 732 366 758 366" />
+            <path class="flow-line return-line" d="M868 414 C842 536 250 526 174 198" />
+
+            <circle class="pulse-dot dot-one" cx="314" cy="150" r="7" />
+            <circle class="pulse-dot dot-two" cx="584" cy="150" r="7" />
+            <circle class="pulse-dot dot-three" cx="858" cy="150" r="7" />
+            <circle class="pulse-dot dot-four" cx="452" cy="366" r="7" />
+            <circle class="pulse-dot dot-five" cx="728" cy="366" r="7" />
+
+            <g class="timing-strip">
+              <text x="84" y="520">Timing Trace</text>
+              <path d="M82 552 L130 552 L142 520 L164 582 L184 526 L210 560 L244 560 L256 540 L284 540 L298 570 L328 570 L342 528 L370 528 L384 558 L424 558 L438 538 L480 538 L494 574 L536 574 L554 526 L598 526 L618 558 L674 558 L694 532 L744 532 L766 576 L814 576 L838 522 L894 522 L918 558 L982 558 L1000 540 L1042 540" />
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="section craft-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Workbench Notes</p>
+          <h2>Curiosity with a test fixture attached.</h2>
+          <p>
+            I keep returning to the same practice: read the signal, reproduce the issue, make the
+            smallest correct change, then validate it across real interfaces. That rhythm turns hard
+            bugs into readable systems.
+          </p>
+        </div>
+        <div class="craft-grid">
+          <article class="craft-card reveal">
+            <span>01</span>
+            <h3>Read the signal</h3>
+            <p>CAN frames, thread timing, kernel logs, and trace captures get treated as first-class design inputs.</p>
+          </article>
+          <article class="craft-card reveal">
+            <span>02</span>
+            <h3>Own the root cause</h3>
+            <p>Race conditions, legacy defects, and field issues are followed until the fix explains the symptom cleanly.</p>
+          </article>
+          <article class="craft-card reveal">
+            <span>03</span>
+            <h3>Validate before release</h3>
+            <p>Unit, integration, regression, HIL, and SIL checks are connected back to the behavior that matters.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>Embedded delivery from feature work to issue triage.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span>Mar 2025 - Present</span>
+              <strong>Sprouts AI</strong>
+              <small>Software Engineer (Embedded C++) | Chicago, IL</small>
+            </div>
+            <ul>
+              <li>Designed, developed, and maintained embedded software in modern Embedded C++ (C++17/20) on Linux targets, cutting real-time control latency 35% by implementing new features with optimized scheduling and lock-free multithreading.</li>
+              <li>Developed multithreaded applications in embedded Linux using POSIX threads and IPC, increasing throughput 20% while independently resolving complex concurrency and race-condition defects.</li>
+              <li>Performed root cause analysis and issue triage on production firmware, debugging with GDB and Valgrind to reduce critical software defects 40% and accelerate resolution of complex issues.</li>
+              <li>Supported software integration, testing, and validation by verifying CAN/SAE J1939 and Ethernet traffic with CANape and Wireshark, collaborating with cross-functional teams to ship production-ready C++ modules.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span>Aug 2023 - Mar 2025</span>
+              <strong>Resilience Inc</strong>
+              <small>Software Engineer (C++/Linux Multithreading) | Chicago, IL</small>
+            </div>
+            <ul>
+              <li>Built and improved embedded C++ applications on embedded Linux, implementing new features and refactoring legacy code to cut latency 15% on real-time control endpoints.</li>
+              <li>Engineered multithreaded software with lock-free data structures and IPC across CAN bus, SAE J1939, Ethernet, and SPI/I2C channels, raising data throughput 20%.</li>
+              <li>Debugged and resolved complex software issues independently with GDB and Valgrind, driving root cause analysis that reduced field-issue tickets 18%.</li>
+              <li>Supported software integration, testing, and validation through test plans, FMEA, and HIL/SIL regression cycles, partnering with cross-functional engineering teams on MISRA C++ compliant releases.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span>Apr 2018 - Aug 2023</span>
+              <strong>Tata Steel</strong>
+              <small>Software Engineer (Embedded C++/Linux)</small>
+            </div>
+            <ul>
+              <li>Developed and maintained embedded software in Embedded C++ and C on Linux for industrial machine systems, integrating control units and sensor arrays via CAN, SAE J1939, SPI/I2C, and serial.</li>
+              <li>Implemented multithreaded real-time firmware, tuning scheduling and lock-free structures to deliver sub-millisecond response and 99.99% uptime across production lines.</li>
+              <li>Led root cause analysis and issue triage on legacy embedded code, validating CAN/Ethernet traffic with CANape and Wireshark to improve control response 30%.</li>
+              <li>Resolved complex defects independently and led V&V with board bring-up and NVM qualification, mentoring a 5-engineer team across the SDLC and lifting first-pass yield 22%.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section stack-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Toolchain</p>
+          <h2>Built for close-to-hardware debugging.</h2>
+        </div>
+        <div class="toolchain reveal" aria-label="Key technical skills">
+          <span>Embedded C++</span>
+          <span>C++17/20</span>
+          <span>Embedded C</span>
+          <span>Embedded Linux</span>
+          <span>Linux Kernel</span>
+          <span>Device Drivers</span>
+          <span>POSIX Threads</span>
+          <span>Lock-Free Structures</span>
+          <span>IPC</span>
+          <span>RTOS</span>
+          <span>CAN</span>
+          <span>SAE J1939</span>
+          <span>Ethernet</span>
+          <span>SPI/I2C</span>
+          <span>GDB</span>
+          <span>Valgrind</span>
+          <span>CANape</span>
+          <span>Wireshark</span>
+          <span>HIL/SIL</span>
+          <span>MISRA C++</span>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Project Lab</p>
+          <h2>Systems projects with source and live evidence.</h2>
+          <p>
+            The portfolio spans embedded Linux, device drivers, operating systems, market data,
+            GenAI orchestration, full-stack apps, distributed deployments, and mobile builds.
+          </p>
+        </div>
+
+        <div class="project-controls reveal" aria-label="Project filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="embedded">Embedded</button>
+          <button class="filter-button" type="button" data-filter="data">Data</button>
+          <button class="filter-button" type="button" data-filter="ai">AI</button>
+          <button class="filter-button" type="button" data-filter="apps">Apps</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal" data-category="embedded">
+            <span>Linux Kernel</span>
+            <h3>Linux Character Device Driver</h3>
+            <p>Kernel module with lifecycle handling, ioctl paths, proc debugging, and semaphore-based synchronization for embedded Linux integration.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="embedded">
+            <span>Operating Systems</span>
+            <h3>EXPOS - Experimental Operating System</h3>
+            <p>Built OS fundamentals including scheduling, memory management, system calls, and a filesystem, reinforcing C++ systems discipline.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="embedded">
+            <span>Computer Architecture</span>
+            <h3>16-Bit RISC Processor</h3>
+            <p>Processor lab covering instruction flow, datapath thinking, and hardware/software boundaries useful for embedded development.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="data">
+            <span>Low Latency C++</span>
+            <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+            <p>C++ multicast market-data handler focused on packet parsing, feed reliability, and low-latency stream processing.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="data">
+            <span>Streaming Data</span>
+            <h3>Real-time Stock Market Analysis Pipeline</h3>
+            <p>Realtime pipeline for ingesting, processing, and analyzing stock-market signals across distributed data components.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="data">
+            <span>Trading Systems</span>
+            <h3>TradeSentinel</h3>
+            <p>Full-stack trading analytics experience with signal exploration, market views, and deployable product polish.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai">
+            <span>LangGraph</span>
+            <h3>AskMyStore</h3>
+            <p>AI orchestration app using graph-style flows to answer store questions with tool use, state, and product-facing UX.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://ask-my-store.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai">
+            <span>LangChain</span>
+            <h3>LangChain Chat with Search</h3>
+            <p>Search-augmented conversational system that connects retrieval, tool calls, and response generation in a practical workflow.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai">
+            <span>Agent Runtime</span>
+            <h3>AgentFlow</h3>
+            <p>Agent orchestration project exploring planning, tool coordination, and controlled execution flows for AI workflows.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/openAI-Agent-SDK" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/openAI-Agent-SDK" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai">
+            <span>Protocol Tooling</span>
+            <h3>MCP</h3>
+            <p>Model Context Protocol experiments focused on tool boundaries, context exchange, and reliable agent integration points.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/MCP" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/MCP" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ai">
+            <span>Research</span>
+            <h3>Comparative Movie Recommendation Study</h3>
+            <p>IEEE-published recommendation-system study with notebook source and improved error-function experimentation.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps">
+            <span>React</span>
+            <h3>STRANGERS</h3>
+            <p>Frontend application with deployed UX, reusable components, and production-oriented responsive interface work.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://strangers-react.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps">
+            <span>Product App</span>
+            <h3>HireLoop</h3>
+            <p>Hiring workflow application covering product architecture, interface design, and end-to-end application development.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps">
+            <span>Kubernetes</span>
+            <h3>Voting App</h3>
+            <p>Kubernetes deployment practice for a multi-service voting application, covering containers, manifests, and service orchestration.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Kubernetes-K8" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/Kubernetes-K8" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps">
+            <span>iOS</span>
+            <h3>Pitch Perfect</h3>
+            <p>iOS app exploring audio capture, playback effects, stateful UI, and mobile development fundamentals.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps">
+            <span>Android</span>
+            <h3>Tic Tac Toe</h3>
+            <p>Android game project focused on interaction state, mobile UI behavior, and clean implementation of classic game logic.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Walkthrough</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="research" class="section research-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Research And Proof</p>
+          <h2>Notes, standards, and published work.</h2>
+        </div>
+        <div class="research-grid">
+          <article class="research-card reveal">
+            <span>Publication</span>
+            <h3>IEEE 2021 - A Comparative Study of Movie Recommendation Systems with Improved Error Function</h3>
+            <p>Published research connecting experimentation, evaluation, and reproducible implementation.</p>
+            <div class="project-links">
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+              <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </article>
+          <article class="research-card reveal">
+            <span>Engineering Reference Points</span>
+            <h3>Embedded systems, firmware, V&V, and hardware-in-the-loop evidence.</h3>
+            <p>
+              I study the work as an end-to-end system: requirements, architecture, driver interfaces,
+              test benches, trace captures, diagnostics, and release evidence all need to reinforce
+              each other.
+            </p>
+            <div class="reference-tags" aria-label="Research focus tags">
+              <span>RTOS/Linux</span>
+              <span>Driver Development</span>
+              <span>Data Acquisition</span>
+              <span>HIL/SIL</span>
+              <span>V&V</span>
+              <span>CAN/J1939</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="contact-panel reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let us talk about embedded systems that need evidence, not guesswork.</h2>
+          <p>
+            Chicago-based software engineer focused on Embedded C++, Linux, diagnostics, validation,
+            and real-time behavior.
+          </p>
+          <div class="contact-links">
+            <a class="button primary" href="mailto:devkumar.dklv@gmail.com">Email Dev</a>
+            <a class="button secondary" href="tel:+13125328223">Call</a>
+            <a class="button secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
